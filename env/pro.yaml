@@ -313,9 +313,15 @@ principals:
           - name: t_monitoritzacio_metriques
             patternType: literal
             operations: [Describe, Read, DescribeConfigs]
+          - name: metro_alarmes_tren
+            patternType: literal
+            operations: [Describe, Read]
 
       - consumerGroups:
           - name: connect-elk-dev
+            patternType: literal
+            operations: [Describe, Read]
+          - name: fabric_consumer_1
             patternType: literal
             operations: [Describe, Read]
   - name: User:KRB_SYSLOG

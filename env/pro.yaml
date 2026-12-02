@@ -539,6 +539,9 @@ principals:
           - name: dev_consumer
             patternType: prefixed
             operations: [Describe, Read]
+          - name: bus_mobile_charge_1
+            patternType: prefixed
+            operations: [Describe, Read]
   - name: User:krb_splunk
     permissions:
       - topics:
